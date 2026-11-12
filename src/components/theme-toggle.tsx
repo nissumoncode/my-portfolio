@@ -29,14 +29,8 @@ export function ThemeToggle({ className }: { className?: string }) {
       title="Toggle light and dark mode"
       className={className}
     >
-      <SunIcon
-        aria-hidden="true"
-        className="hidden dark:block size-[18px]"
-      />
-      <MoonIcon
-        aria-hidden="true"
-        className="block dark:hidden size-[18px]"
-      />
+      <SunIcon aria-hidden="true" className="hidden dark:block size-4.5" />
+      <MoonIcon aria-hidden="true" className="block dark:hidden size-4.5" />
     </Button>
   );
 }

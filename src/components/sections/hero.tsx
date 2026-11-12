@@ -33,12 +33,12 @@ export function Hero() {
       {/* Ambient background glows */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-40 -right-32 h-[28rem] w-[28rem] rounded-full glow-violet blur-3xl"
+        className="pointer-events-none absolute -top-40 -right-32 h-112 w-md rounded-full glow-violet blur-3xl"
       />
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-64 -left-40 h-[26rem] w-[26rem] rounded-full glow-cyan blur-3xl"
+        className="pointer-events-none absolute top-64 -left-40 `h-104 w-104 rounded-full glow-cyan blur-3xl"
       />
 
       <div className="grid grid-cols-1 items-center gap-12 py-10 sm:gap-14 sm:py-14 md:py-20 lg:grid-cols-[1.05fr_0.95fr]">
@@ -117,11 +117,11 @@ export function Hero() {
 
         {/* Responsive portrait with floating technology labels */}
         <div
-          className="relative mx-auto w-full max-w-[280px] animate-fade-in sm:max-w-[340px] lg:max-w-[420px]"
+          className="relative mx-auto w-full max-w-70 animate-fade-in sm:max-w-85 lg:max-w-105"
           style={{ animationDelay: "0.2s" }}
         >
           {/* Image with premium Purple Violet border */}
-          <div className="relative rounded-[2rem] bg-gradient-to-br from-violet-500 via-purple-600 to-fuchsia-500 p-[3px] shadow-xl shadow-violet-500/25">
+          <div className="relative rounded-4xl bg-linear-to-br from-violet-500 via-purple-600 to-fuchsia-500p-0.75 shadow-xl shadow-violet-500/25">
             <div className="overflow-hidden rounded-[calc(2rem-3px)] bg-black">
               <Image
                 src="/image.png"

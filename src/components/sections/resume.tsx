@@ -43,7 +43,7 @@ export function Resume() {
           <iframe
             src="/resume.pdf#toolbar=1&navpanes=0"
             title="Nafiz Iqbal Sumon's Resume"
-            className="h-[600px] w-full bg-white sm:h-[800px]"
+            className="h-150 w-full bg-white sm:h-200"
           />
         </div>
       </div>

@@ -23,7 +23,7 @@ function CategoryIcon({ name }: { name: string }) {
   const Icon = categoryIcons[name] ?? TerminalIcon;
 
   return (
-    <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-primary/15 to-cyan-brand/15 text-primary">
+    <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-linear-to-br from-primary/15 to-cyan-brand/15 text-primary">
       <Icon aria-hidden="true" className="size-5" />
     </span>
   );

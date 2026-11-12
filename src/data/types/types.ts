@@ -71,7 +71,7 @@ export interface Project {
   ideas: string[];
   /** PLACEHOLDER hrefs — "#" until real links are provided; null hides the button */
   liveUrl: string | null;
-  githubUrl: string | null;
+  githubUrl: string | string[] | null;
   /** Paths under /public/images/projects/<id>/ — empty falls back to a gradient */
   screenshots: string[];
   featured?: boolean;

@@ -65,7 +65,7 @@ export default function ResumePage() {
         <iframe
           src="/resume.pdf"
           title="Nafiz Iqbal Sumon's Resume"
-          className="h-[75vh] min-h-[600px] w-full bg-white"
+          className="h-[75vh] min-h-150 w-full bg-white"
         />
       </section>
 

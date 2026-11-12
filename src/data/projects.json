@@ -1,56 +1,81 @@
 
 [
   {
-    "id": "taskflow",
-    "title": "TaskFlow",
-    "tagline": "Kanban task manager with realtime collaboration",
-    "overview": "PLACEHOLDER — a full-stack kanban board where teams drag tasks across stages, comment in realtime, and track progress with lightweight analytics.",
-    "role": "Solo project — designed, built, and deployed end to end.",
-    "techStack": ["Next.js", "TypeScript", "Socket.IO", "PostgreSQL"],
+    "id": "bazar-dor",
+    "title": "Bazar Dor",
+    "tagline": "Bengali product price tracking and market comparison platform",
+    "overview": "Bazar Dor is a Bengali-language web application that helps users explore daily essential product prices, compare market prices, and track price changes. Users can browse product categories, view detailed pricing information, and understand market price trends.",
+    "role": "Full-stack project",
+    "techStack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "DaisyUI",
+      "Better Auth",
+      "MongoDB",
+      "React Hot Toast"
+    ],
     "features": [
-      "Drag-and-drop boards with optimistic UI updates",
-      "Realtime multi-user sync over WebSockets",
-      "Rich-text task descriptions and checklists",
-      "Keyboard-first navigation for power users"
+      "Browse essential products with Bengali names and current prices",
+      "Explore rising and falling product price trends",
+      "Browse product categories and sort by price",
+      "View minimum, maximum, average, and market-wise prices",
+      "Email and password authentication",
+      "GitHub OAuth login",
+      "Protected routes and profile management",
+      "Responsive UI with loading and error states"
     ],
-    "challenges": [
-      "Keeping drag-and-drop state consistent across clients — solved with a server-authoritative move queue and reconciliation on reconnect.",
-      "Avoiding duplicated websocket traffic by batching XP-like events into per-frame commits."
-    ],
-    "ideas": [
-      "Add native-mobile shell via Capacitor",
-      "Introduce AI-assisted task breakdown suggestions"
-    ],
-    "liveUrl": null,
-    "githubUrl": null,
-    "screenshots": [],
+    "challenges": [],
+    "ideas": [],
+    "liveUrl": "https://bazar-dor-project-delta.vercel.app",
+    "githubUrl": "https://github.com/nissumoncode/bazar-dor-project",
+    "screenshots": ["/bazar-dor.png"],
     "featured": true
   },
   {
-    "id": "shopstack",
-    "title": "ShopStack",
-    "tagline": "Headless e-commerce storefront with instant search",
-    "overview": "PLACEHOLDER — a storefront consuming a commerce API with a faceted catalog, instant search-as-you-type, and a checkout flow.",
-    "role": "Frontend lead — owned catalog UX, search, and performance budget.",
-    "techStack": ["Next.js", "React", "Zustand", "Tailwind CSS"],
+    "id": "studiospace",
+    "title": "StudioSpace",
+    "tagline": "Creative studio marketplace and booking management platform",
+    "overview": "StudioSpace is a creative studio marketplace where users can explore creative spaces, view studio details, and book studios for their projects. Studio owners can list and manage their studios, while users can manage their bookings through their accounts.",
+    "role": "Full-stack project",
+    "techStack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Better Auth",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT Authentication"
+    ],
     "features": [
-      "Faceted filtering with shareable URLs",
-      "Sub-50ms instant search against a product index",
-      "Persisted cart with cross-tab sync"
+      "Email and password authentication",
+      "Google authentication",
+      "Explore and filter creative studios by category",
+      "View detailed studio information",
+      "Add, edit, and delete studio listings",
+      "Manage personal studio listings",
+      "Book studios and view booking history",
+      "Manage booking statuses and cancel pending bookings",
+      "Prevent overlapping studio bookings",
+      "Protected routes and authenticated API operations",
+      "Responsive UI with loading and error states"
     ],
-    "challenges": [
-      "Rendering thousands of SKUs without jank — solved with virtualized lists and memoized facets.",
-      "Keeping filter state in the URL canonical across back/forward navigation."
-    ],
-    "ideas": [
-      "Add wishlists and price-drop alerts",
-      "Localize currency and shipping rules"
-    ],
-    "liveUrl": null,
-    "githubUrl": null,
-    "screenshots": [],
+    "challenges": [],
+    "ideas": [],
+    "liveUrl": "https://studiospace-marketplace.vercel.app",
+    "githubUrl": [
+  "https://github.com/nissumoncode/studiospace-client-repo",
+  "https://github.com/nissumoncode/studiospace-server-repo"
+],
+    "screenshots": ["/studiospace.png"],
     "featured": true
   },
+
+
   {
     "id": "pulseboard",
     "title": "PulseBoard",

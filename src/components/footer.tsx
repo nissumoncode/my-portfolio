@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowUpIcon } from "lucide-react";
 
 import { SocialLinks } from "@/components/social-links";
-import { Separator } from "@/components/ui/separator";
+
 import { Button } from "@/components/ui/button";
 import profile from "@/data/profile.json";
 

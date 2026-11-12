@@ -31,7 +31,7 @@ export function Experience() {
           <li key={i} className="relative">
             <span
               aria-hidden="true"
-              className="absolute top-1/2 -left-[31px] h-3 w-3 -translate-y-1/2 rounded-full border-2 border-background"
+              className="absolute top-1/2 -left-7.75 h-3 w-3 -translate-y-1/2 rounded-full border-2 border-background"
               style={{
                 background:
                   "linear-gradient(135deg, var(--brand-violet), var(--brand-cyan))",

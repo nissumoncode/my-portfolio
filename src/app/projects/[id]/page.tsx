@@ -12,6 +12,14 @@ import {
   ListChecksIcon,
   ScrollTextIcon,
 } from "lucide-react";
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogHeader,
+  DialogTitle,
+  DialogTrigger,
+} from "@/components/ui/dialog";
 
 import projects from "@/data/projects.json";
 import type { Project } from "@/data/types/types";
@@ -78,6 +86,12 @@ export default async function ProjectPage({ params }: { params: Params }) {
     .filter((p: Project) => p.id !== project.id)
     .slice(0, 3);
 
+  const githubUrls = Array.isArray(project.githubUrl)
+    ? project.githubUrl
+    : project.githubUrl
+      ? [project.githubUrl]
+      : [];
+
   const monogram = project.title
     .replace(/[^a-zA-Z]/g, "")
     .slice(0, 2)
@@ -135,17 +149,43 @@ export default async function ProjectPage({ params }: { params: Params }) {
             </Badge>
           )}
 
-          {project.githubUrl ? (
-            <Button variant="outline" asChild>
-              <a
-                href={project.githubUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <GitHubIcon className="size-4" />
-                GitHub repository
-              </a>
-            </Button>
+          {githubUrls.length > 0 ? (
+            <Dialog>
+              <DialogTrigger asChild>
+                <Button variant="outline">
+                  <GitHubIcon className="size-4" />
+                  GitHub Repo
+                </Button>
+              </DialogTrigger>
+
+              <DialogContent>
+                <DialogHeader>
+                  <DialogTitle>{project.title} Repositories</DialogTitle>
+
+                  <DialogDescription>
+                    Choose a repository to explore the source code.
+                  </DialogDescription>
+                </DialogHeader>
+
+                <div className="flex flex-col gap-3">
+                  {githubUrls.map((url, i) => (
+                    <Button key={url} variant="outline" asChild>
+                      <a href={url} target="_blank" rel="noopener noreferrer">
+                        <GitHubIcon className="size-4" />
+
+                        {githubUrls.length === 2
+                          ? i === 0
+                            ? "Client Repository"
+                            : "Server Repository"
+                          : "GitHub Repository"}
+
+                        <ArrowUpRightIcon className="ml-auto size-4" />
+                      </a>
+                    </Button>
+                  ))}
+                </div>
+              </DialogContent>
+            </Dialog>
           ) : (
             <Badge variant="coming" className="gap-1.5 px-3 py-1.5">
               <GitHubIcon className="size-3.5" />

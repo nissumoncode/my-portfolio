@@ -16,7 +16,7 @@ export function Contact() {
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-0 left-1/2 h-80 w-[36rem] -translate-x-1/2 rounded-full glow-violet blur-3xl"
+        className="pointer-events-none absolute top-0 left-1/2 h-80 w-xl -translate-x-1/2 rounded-full glow-violet blur-3xl"
       />
 
       <SectionHeading

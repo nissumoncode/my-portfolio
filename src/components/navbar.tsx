@@ -69,8 +69,13 @@ export function Navbar() {
     return () => observer.disconnect();
   }, [isHome]);
 
-  const hrefFor = (hash: string) => (isHome ? hash : `/${hash}`);
+  const hrefFor = (href: string) => {
+    if (href.startsWith("#")) {
+      return isHome ? href : `/${href}`;
+    }
 
+    return href;
+  };
   return (
     <header
       className={cn(
@@ -137,7 +142,7 @@ export function Navbar() {
                 aria-label="Open navigation menu"
                 className="md:hidden"
               >
-                <MenuIcon aria-hidden="true" className="size-[18px]" />
+                <MenuIcon aria-hidden="true" className="size-4.5" />
               </Button>
             </SheetTrigger>
 
